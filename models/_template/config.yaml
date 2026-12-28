@@ -1,0 +1,20 @@
+# Default configuration template for a new model.
+model:
+  name: template_model
+  league: nfl # nfl | cfb | both
+  version: "0.1.0"
+
+data:
+  train_seasons: []
+  val_seasons: []
+  test_seasons: []
+
+features: []
+
+training:
+  random_seed: 42
+  params: {}
+
+outputs:
+  save_artifacts: true
+  results_subdir: template_model
