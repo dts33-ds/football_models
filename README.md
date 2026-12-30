@@ -12,9 +12,10 @@ football_models/
 │   └── techniques/      # Notes on data science & football analytics methods
 ├── models/              # One self-contained directory per model project
 │   └── _template/       # Starter template to copy for new models
-├── research/            # Exploratory notebooks & literature/article notes
-│   ├── literature/      # Paper summaries, references, key takeaways
-│   └── notebooks/       # Shared exploratory analysis notebooks
+├── research/            # Exploratory notebooks, project ideas & study guides
+│   ├── ideas/           # Research proposals for upcoming models
+│   ├── notebooks/       # Shared exploratory analysis notebooks
+│   └── study_guides/    # Intuitive, math-light guides to DS concepts
 ├── results/             # Shareable outputs for college & NFL teams
 │   ├── figures/         # Exported charts and visuals
 │   ├── reports/         # Memos, briefs, slide decks, write-ups
