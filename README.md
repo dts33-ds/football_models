@@ -1,6 +1,6 @@
 # football_models
 
-Data science models, research, and reusable Python utilities for college and NFL football analytics—structured to produce clear, reproducible insights suitable for sharing with teams.
+Data science models, research, and Python code for college and NFL football analytics.
 
 ## Repository Structure
 
