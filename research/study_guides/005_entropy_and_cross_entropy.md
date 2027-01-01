@@ -61,8 +61,12 @@ Look how the $y_i$ and $(1 - y_i)$ act like **on/off light switches**:
 
 ---
 
+## Quick Check-Yourself
 ## Practice Problems
 
+1. **Suppose our model predicts $\hat{p} = 0.90$ (90% Pass), and the offense actually *runs* ($y = 0$). Which number goes inside the log: `0.90` or `0.10`?**
+   <details><summary>Click for answer</summary>
+   **`0.10`**! Because the offense ran, we evaluate $-\ln(1 - 0.90) = -\ln(0.10) \approx 2.30$—a big surprise!
 1. **Score Two Plays' Surprise:** Using the natural log values $\ln(0.90) \approx -0.105$, $\ln(0.50) \approx -0.693$, and $\ln(0.10) \approx -2.303$, compute the Cross-Entropy Surprise score for:
    - **Play A:** Model predicts `90% Pass` ($\hat{p} = 0.90$), and the offense **Passes** ($y = 1$).
    - **Play B:** Model predicts `90% Pass` ($\hat{p} = 0.90$), and the offense **Runs** ($y = 0$).
@@ -72,6 +76,9 @@ Look how the $y_i$ and $(1 - y_i)$ act like **on/off light switches**:
    - **Play B ($y = 0$):** $\text{Surprise} = -\ln(1 - 0.90) = -\ln(0.10) \approx \mathbf{2.303}$ (over **20 times** more surprising!).
    </details>
 
+2. **Why is it dangerous if a model is *overconfident* (predicting 99.9% pass when the true rate is 90%)?**
+   <details><summary>Click for answer</summary>
+   Because $-\ln(0.001) \approx 6.9$! Just a few rare runs will explode the team's average surprise score. That's why we check **calibration** first.
 2. **Rank Three Teams by Entropy:** Without a calculator, rank these three teams from **lowest entropy (most predictable)** to **highest entropy (most unpredictable)**:
    - Team X: Passes 50% of the time
    - Team Y: Passes 95% of the time
